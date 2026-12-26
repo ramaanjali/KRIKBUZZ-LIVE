@@ -1,0 +1,55 @@
+/* MAIN APP LAYOUT */
+
+.app-container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #0b1511;
+  overflow-x: hidden;
+}
+
+/* MAIN CONTENT */
+
+.main-container {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #0b1511;
+}
+
+/* NAVBAR */
+
+.navbar {
+  width: 100%;
+  height: 70px;
+  min-height: 70px;
+  flex-shrink: 0;
+}
+
+/* PAGE CONTENT */
+
+.page-content {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  background: #0b1511;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+  .app-container {
+    width: 100%;
+  }
+
+  .main-container {
+    width: 100%;
+  }
+
+  .page-content {
+    width: 100%;
+  }
+}
